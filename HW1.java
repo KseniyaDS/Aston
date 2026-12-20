@@ -6,6 +6,11 @@ public class Homework {
         printColor();
         compareNumbers();
         System.out.println(isSumInRange(10, 5));
+        numberSign();
+        System.out.println(isNegative(-4));
+        printString("Кот", 6);
+        System.out.println(isLeapYear(2026));
+
     }
 
 
@@ -71,5 +76,47 @@ public class Homework {
     }
 
     //Задание 6
+    public static void numberSign(int number) {
+          if (number >= 0) {
+            System.out.println("Число положительное");
+        } 
+          else {
+            System.out.println("Число отрицательное");
+        }
+    }
+
+    //Задание 7
+    public static boolean isNegative(int number) {
+        if (number > 0) {
+            return false;
+        } 
+        else {
+            retuen true;
+        }
+    }
+
+    //Задание 8
+    public static void printString(string word, int number) {
+        (for int i = 0, i < number, i++) {
+        System.out.println(word);
+        }
+
+    //Задание 9
+    public static boolean isLeapYear(int year) {
+        if (year % 400 == 0) {
+            return true;
+        }
+        else if (year % 100 == =) {
+            return false;
+        }
+        else if (year % 4 ==0) {
+            return true;
+        }
+        else {
+            retuen false;
+        }
+    }
+
+    //Задание 10
     
 }
