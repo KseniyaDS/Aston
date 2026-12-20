@@ -10,7 +10,7 @@ public class Homework {
         System.out.println(isNegative(-4));
         printString("Кот", 6);
         System.out.println(isLeapYear(2026));
-
+        changeArray();
     }
 
 
@@ -97,7 +97,7 @@ public class Homework {
 
     //Задание 8
     public static void printString(string word, int number) {
-        (for int i = 0, i < number, i++) {
+        (for int i = 0; i < number; i++) {
         System.out.println(word);
         }
 
@@ -118,5 +118,15 @@ public class Homework {
     }
 
     //Задание 10
+    public static void changeArray() {
+        int[] array = {1, 1, 0, 0, 1, 0, 1, 1, 0, 0};
+
+        for (int i = 0; i < array.lenght; i++) {
+            if (array[i] == 0) 
+            {array [i] == 1;}
+            else {array[i] == 0};
+        System.out.println();
+        }
+    }
     
 }
