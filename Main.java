@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+        //Задание1
         Dog dogBobik = new Dog("Бобик");
         dogBobik.run(150);
         dogBobik.run(600);
@@ -39,5 +40,20 @@ public class Main {
         System.out.println("Всего животных создано: " + Animal.count);
         System.out.println("Всего собак создано: " + Dog.dogCount);
         System.out.println("Всего котов создано: " + Cat.catCount);
+
+        
+    //Задание2
+     Shape circle = new Circle(5, "Красный", "Чёрный");
+        Shape rectangle = new Rectangle(4, 6, "Синий", "Белый");
+        Shape triangle = new Triangle(3, 4, 5, "Зелёный", "Жёлтый");
+
+        System.out.print("Круг -> ");
+        circle.printInfo();
+
+        System.out.print("Прямоугольник -> ");
+        rectangle.printInfo();
+
+        System.out.print("Треугольник -> ");
+        triangle.printInfo();
     }
 }
